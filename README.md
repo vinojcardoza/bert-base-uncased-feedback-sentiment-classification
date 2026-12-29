@@ -116,6 +116,10 @@ The published model was trained with:
 - Datasets 5.2.0
 - Tokenizers 0.23.3
 
+## Contributing
+
+Contributions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md), and please follow the [Code of Conduct](CODE_OF_CONDUCT.md). To report a security problem, see [SECURITY.md](SECURITY.md).
+
 ## License
 
-Apache 2.0. The base model (`bert-base-uncased`) and the dataset are also licensed under Apache 2.0.
+Licensed under the [Apache License 2.0](LICENSE). The base model (`bert-base-uncased`) and the dataset are also licensed under Apache 2.0.
