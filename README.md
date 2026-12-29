@@ -101,12 +101,6 @@ Results of the published model on the test split (629 comments):
 
 Test accuracy: **0.936**. On the validation split: accuracy 0.951, macro F1 0.784, weighted F1 0.945.
 
-## Limitations
-
-- The test split is heavily imbalanced: 89% of it is Positive, so always predicting Positive would already score 0.893 accuracy. Judge the model by its per-class and macro scores, not accuracy alone.
-- Neutral (F1 0.530) and Negative (F1 0.667) are much weaker than Positive. Neutral feedback is often classified as another class.
-- The model was trained on short English e-commerce feedback. Expect lower quality on other languages, domains or long texts.
-
 ## Framework versions
 
 The published model was trained with:
